@@ -8,7 +8,7 @@ input('Presiona Enter para comenzar')
 # El juego ya ha comenzado/reglamentos
 print('---Reglas del juego---\n')
 print('Tienes 10 intentos para adivinar el número secreto entre 1 y 100.\n')
-print('Después de cada intento, recibirás pistas sobre si tu número es demasiado alto o demasiado bajo.\n')
+print('Después de cada intento, recibirás pistas sobre si tus colores estan bien colocados o mal colocados\n')
 print('Tienes seis colores para elegir: rojo, azul, verde, amarillo, naranja y morado.\n')
 print('Cada color representa una letra del código secreto.\n')
 print('El código secreto tiene cuatro letras y puede contener letras repetidas.\n')
