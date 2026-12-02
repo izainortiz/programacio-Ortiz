@@ -50,6 +50,6 @@ Bon dia, sóc Izain i m'agradaria aprendre aquesta matéria perqué me interesa 
   </a>
 </div>
 
-* **🛠️ Tecnologías usadas:** C# *(cámbialo si usaste otro lenguaje)*
-* **💡 De qué trata:** Práctica final de clase donde recreé el juego Mastermind aplicando lógica de programación y control de turnos.
+* **🛠️ Tecnologías usadas:** C# Python
+* **💡 De qué trata:** Práctica final de clase donde recreé el juego Mastermind aplicando las técnicas que me ha enseñado mi profesor.
 * **🔗 Enlace directo:** [Ver el código del proyecto aquí](https://github.com)
