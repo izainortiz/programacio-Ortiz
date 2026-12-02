@@ -42,7 +42,7 @@ Bon dia, sóc Izain i m'agradaria aprendre aquesta matéria perqué me interesa 
 ### 🏆 Mi mejor proyecto destacado
 
 > [!TIP]
-> **📌 Nombre de tu mejor proyecto** — *Escribe aquí en una frase qué hace tu programa o juego.*
+> **📌 Mastermind Game (práctica final)** — *Juego clásico de lógica y deducción de códigos secretos.*
 
 <div align="center">
   <a href="https://github.com">
@@ -50,29 +50,6 @@ Bon dia, sóc Izain i m'agradaria aprendre aquesta matéria perqué me interesa 
   </a>
 </div>
 
-* **🛠️ Tecnologías usadas:** C# / Python / HTML *(deja las que hayas usado)*
-* **💡 De qué trata:** Explica brevemente por qué este es tu proyecto favorito del cole o qué problema resuelve.
+* **🛠️ Tecnologías usadas:** C# *(cámbialo si usaste otro lenguaje)*
+* **💡 De qué trata:** Práctica final de clase donde recreé el juego Mastermind aplicando lógica de programación y control de turnos.
 * **🔗 Enlace directo:** [Ver el código del proyecto aquí](https://github.com)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
