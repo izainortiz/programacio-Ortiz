@@ -1,55 +1,43 @@
-# programacio-Ortiz
-Projectes de l'assignatura de 1r de Batxillerat-El Calamot.
+# Programació
 
-Nom - Izain
-Cognoms - Ortiz Martín
-Classe - 1r batx B
-Modalitat - Tecnológic
+Hola, soc l'Izain i aquest repositori és per als exercicis de programació que faig a 1r de Batxillerat B, a l'Institut El Calamot.
 
+## Exercicis
 
-Presentació:
-Bon dia, sóc Izain i m'agradaria aprendre aquesta matéria perqué me interesa i pot ser que l'utilitzi en el futur..
+- `Hola mon`: variables i primers programes.
+- `operacions`: operacions amb nombres i textos.
+- `condicionals` i `condicionals 2`: exercicis amb condicions.
+- `Bucles.py`: exercicis amb bucles.
+- `llistes` i `llistes 2`: exercicis amb llistes.
 
+## La meva activitat a GitHub
 
-<div align="center">
+Aquestes targetes mostren les estadístiques dels meus commits i la ratxa de dies amb activitat a GitHub:
 
-# 📊 Panel de Actividad en GitHub
-![Visual Studio](https://shields.io)
-![GitHub](https://shields.io)
+Les dades són del meu compte sencer, no només d'aquest repositori.
 
-</div>
+![Estadístiques de GitHub](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=izainortiz&theme=github_dark)
 
----
+![Ratxa de GitHub](https://streak-stats.demolab.com/?user=izainortiz&locale=es&theme=dark&background=0d1117&ring=58a6ff&fire=ff7b72&currStreakLabel=e6edf3&sideLabels=8b949e&dates=8b949e&currStreakNum=e6edf3&sideNums=e6edf3)
 
-### 📈 Mis métricas y racha de programación
+El fons de la pàgina el posa GitHub, però les targetes ara tenen el fons fosc i el text clar.
 
-<div align="center">
-  <!-- Tarjeta principal: Total de commits, PRs y nivel -->
-  <img src="https://vercel.app" alt="Estadísticas generales" />
-  <br/><br/>
-  <!-- Tarjeta de racha: Días seguidos haciendo commits -->
-  <img src="https://demolab.com" alt="Racha de días" />
-  <br/><br/>
-  <!-- Tarjeta de lenguajes más utilizados -->
-  <img src="https://vercel.app" alt="Lenguajes más usados" />
-  <br/><br/>
-  <!-- Gráfico de actividad de contribuciones -->
-  <img src="https://vercel.app" alt="Gráfico de actividad" />
-</div>
+## Pràctica final
 
----
+He fet un joc de Mastermind amb Python. S'ha d'endevinar un codi de quatre colors en deu intents.
 
-### 🏆 Mi mejor proyecto destacado
+Per començar el joc, obre una terminal en aquesta carpeta i escriu:
 
-> [!TIP]
-> **📌 Mastermind Game (práctica final)** — *Juego clásico de lógica y deducción de códigos secretos.*
+```text
+python "práctica final"
+```
 
-<div align="center">
-  <a href="https://github.com">
-    <img src="https://vercel.app" alt="Proyecto destacado" />
-  </a>
-</div>
+## Imatges
 
-* **🛠️ Tecnologías usadas:** C# Python
-* **💡 De qué trata:** Práctica final de clase donde recreé el juego Mastermind aplicando las técnicas que me ha enseñado mi profesor.
-* **🔗 Enlace directo:** [Ver el código del proyecto aquí](https://github.com)
+Les captures del joc són a la carpeta `imagenes`:
+
+![Inici del joc](imagenes/imagen-1.png)
+
+![Segon tros del codi](imagenes/imagen-2.png)
+
+![Últim tros del codi](imagenes/imagen-3.png)
