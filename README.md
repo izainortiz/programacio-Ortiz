@@ -1,6 +1,6 @@
 # Programació
 
-Hola, soc izainortiz i aquest repositori és per als exercicis de programació que faig a 1r de Batxillerat B, a l'Institut El Calamot.
+Hola, soc Izain Ortiz Martin i aquest repositori és per als exercicis de programació que faig a 1r de Batxillerat B, a l'Institut El Calamot.
 
 ## Exercicis
 
