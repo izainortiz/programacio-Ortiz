@@ -32,7 +32,7 @@ Per començar el joc, obre una terminal en aquesta carpeta i escriu:
 python "práctica final"
 ```
 
-1. <a href="https://izainortiz.pyscriptapps.com/dark-brook/latest/" target="_blank" rel="noopener noreferrer">MasterMind</a>
+1. <a href="https://pyscript.com/@izainortiz/dark-brook/latest?files=main.py,index.html" target="_blank" rel="noopener noreferrer">MasterMind</a>
 
 ## Imatges
 
