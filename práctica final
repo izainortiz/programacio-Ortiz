@@ -27,7 +27,7 @@ codigo_usuario = ''
 while intentos > 0:
     print('Tienes', intentos, 'intentos restantes.\n')
     
-    codigo_usuario = input()
+    codigo_usuario = input('')
     
     # se separan las respuestas
     lista_usuario = []
@@ -64,4 +64,4 @@ while intentos > 0:
             if intentos == 0:
                 print('Te has quedado sin intentos. Has perdido.')
                 print('el codigo es')
-                input(codigo_secreto)
+                input('codigo_secreto')
