@@ -31,7 +31,8 @@ Per començar el joc, obre una terminal en aquesta carpeta i escriu:
 ```text
 python "práctica final"
 ```
-Mastermind -> https://izainortiz.pyscriptapps.com/dark-brook/latest/
+
+1. <a href="https://izainortiz.pyscriptapps.com/dark-brook/latest/" target="_blank" rel="noopener noreferrer">MasterMind</a>
 
 ## Imatges
 
