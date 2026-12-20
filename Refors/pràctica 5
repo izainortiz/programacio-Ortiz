@@ -1,0 +1,24 @@
+edat = int(input("Edat: "))
+alçada = float(input("Alçada en cm: "))
+problemes_cardiacs = input("Tens problemes cardíacs? (si/no): ")
+if problemes_cardiacs == "si":
+    print("No compleixes els requisits.")
+elif edat >= 12 and alçada > 140:
+    print("Pots pujar!")
+else:
+    print("No compleixes els requisits.")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
