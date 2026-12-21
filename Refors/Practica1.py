@@ -14,18 +14,3 @@ if preu_total == int(preu_total):
     print("Hola " + Nom + ", el total a pagar és: " + str(int(preu_total)) + " euros")
 else:
     print("Hola " + Nom + ", el total a pagar és: " + str(preu_total) + " euros")
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

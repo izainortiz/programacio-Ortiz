@@ -7,18 +7,3 @@ elif edat >= 12 and alçada > 140:
     print("Pots pujar!")
 else:
     print("No compleixes els requisits.")
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

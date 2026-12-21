@@ -17,20 +17,4 @@ while intents > 0:
 
 if encertat == False:
     print("Has esgotat els intents. El número era el 7")
-        
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+    

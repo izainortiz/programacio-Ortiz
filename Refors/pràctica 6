@@ -1,0 +1,23 @@
+secreta = ["R","V","B","G"]
+jugades=[
+["R","B","V","G"],
+["G","V","B","R"],
+["R","V","B","G"]
+]
+
+jugades[1][0] = "G"
+print("jugada 1 modificada:", jugades[1])
+
+for fila in range (3):
+    colors_en_posicio_exacta = 0
+    for columna in range (4):
+        if jugades[fila][columna] == secreta[columna]:
+            colors_en_posicio_exacta += 1
+    print("jugada", fila, ":", colors_en_posicio_exacta, "plens")
+
+
+
+
+
+
+
